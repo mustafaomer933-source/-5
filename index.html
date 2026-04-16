@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ترياق</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0d1b2a;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+h1 {
+  font-size: 40px;
+  margin-top: 20px;
+}
+
+.box {
+  background: #1b263b;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 10px;
+  text-align: right;
+  line-height: 1.8;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  color: black;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.counter {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ccc;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>ترياق</h1>
+
+<div class="box">
+<h3>قرآن مكتوب</h3>
+
+<p>بسم الله الرحمن الرحيم</p>
+<p>قل هو الله أحد</p>
+<p>الله الصمد</p>
+<p>لم يلد ولم يولد</p>
+<p>ولم يكن له كفوا أحد</p>
+
+</div>
+
+<div class="box">
+<h3>أدعية</h3>
+
+<p id="dua">اللهم اغفر لها وارحمها</p>
+
+<button onclick="increaseCount()">دعاء</button>
+
+<div class="counter">
+عدد مرات الدعاء: <span id="count">0</span>
+</div>
+</div>
+
+</div>
+
+<script>
+let count = 0;
+
+const duas = [
+"اللهم اغفر لها وارحمها",
+"اللهم نور قبرها",
+"اللهم ارحمها رحمة واسعة",
+"اللهم اجعل القرآن شفيعاً لها",
+"اللهم اجمعنا بها في الجنة",
+"اللهم تجاوز عن سيئاتها",
+"اللهم اجعل عملها صدقة جارية"
+];
+
+function increaseCount() {
+  count++;
+  document.getElementById("count").innerText = count;
+
+  let i = Math.floor(Math.random() * duas.length);
+  document.getElementById("dua").innerText = duas[i];
+}
+</script>
+
+</body>
+</html>
